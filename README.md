@@ -7,8 +7,12 @@
 ![KPMG](https://img.shields.io/badge/Penetration_Tester-KPMG-780019?style=for-the-badge&labelColor=080808) ![Mahidol University](https://img.shields.io/badge/Mahidol_University-780019?style=for-the-badge&labelColor=080808)
 
 ![CNPen](https://img.shields.io/badge/CNPen-9E002B?style=for-the-badge&labelColor=080808) ![CAPen](https://img.shields.io/badge/CAPen-9E002B?style=for-the-badge&labelColor=080808) ![CAPenX](https://img.shields.io/badge/CAPenX-9E002B?style=for-the-badge&labelColor=080808)
+</div>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=FF315C)](https://www.linkedin.com/in/sorawanan-jeam)
+<div align="left">
+  <a href="https://www.linkedin.com/in/sorawanan-jeam">
+    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=FF315C" alt="LinkedIn"/>
+  </a>
 </div>
 
 ---
