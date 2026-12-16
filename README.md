@@ -1,97 +1,128 @@
-<h1 align="center">Hi 👋, I'm Sorawanan Jeam</h1>
-<h3>About Me :</h3>
+<div align="center">
 
-- 💻 I’m currently learning about network
+<img width="100%" alt="Sorawanan Jeam — Penetration Tester" src="https://capsule-render.vercel.app/api?type=rect&color=0:080808,100:780019&height=190&section=header&text=SORAWANAN%20JEAM&fontSize=45&fontColor=FFFFFF&desc=PENETRATION%20TESTER&descSize=16&fontAlignY=40&descAlignY=67"/>
 
-- 👀 I’m interested in cyber security and front-end web development
-  
-# 👩‍💻 My GitHub Stats:
- 
-![](https://github-readme-stats.vercel.app/api?username=Sorawanan&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Sorawanan&theme=nightowl&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Sorawanan&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<img alt="Penetration Tester at KPMG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1100&color=FF315C&center=true&vCenter=true&width=650&lines=Penetration+Tester+%40+KPMG;Mahidol+University;Web+%7C+Network+%7C+OT+%7C+EDC+%7C+Forensics;Enumerate.+Exploit.+Secure."/>
+
+![KPMG](https://img.shields.io/badge/Penetration_Tester-KPMG-780019?style=for-the-badge&labelColor=080808) ![Mahidol University](https://img.shields.io/badge/Mahidol_University-780019?style=for-the-badge&labelColor=080808)
+
+![CNPen](https://img.shields.io/badge/CNPen-9E002B?style=for-the-badge&labelColor=080808) ![CAPen](https://img.shields.io/badge/CAPen-9E002B?style=for-the-badge&labelColor=080808) ![CAPenX](https://img.shields.io/badge/CAPenX-9E002B?style=for-the-badge&labelColor=080808)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=FF315C)](https://www.linkedin.com/in/sorawanan-jeam) ![Profile views](https://komarev.com/ghpvc/?username=Sorawanan&color=dc143c&style=flat-square)
+
+</div>
+
 ---
-[![](https://visitcount.itsvg.in/api?id=Sorawanan&icon=0&color=0)](https://visitcount.itsvg.in)
 
-</p>
-<h3 align="left">Languages and Tools :</h3>
-<p align="left"> 
-  
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="50" height="50"/> 
-  </a> 
-  
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="50" height="50"/> 
-  </a> 
-  
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="50" height="50"/> 
-  </a> 
-  
-  <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="50" height="50"/> 
-  </a> 
-  
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="50" height="50"/> 
-  </a> 
-  
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="50" height="50"/> 
-  </a> 
-  
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="50" height="50"/> 
-  </a> 
-  
-  <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="50" height="50"/> 
-  </a> 
-  
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="50" height="50"/> 
-  </a> 
-  
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="50" height="50"/> 
-  </a> 
-  
-  <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="50" height="50"/> 
-  </a> 
-  
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="50" height="50"/> 
-  </a> 
-  
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="50" height="50"/> 
-  </a> 
-  
-  <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="50" height="50"/> 
-  </a> 
-  
-  <a href="https://postman.com" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="50" height="50"/> 
-  </a> 
-  
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="50" height="50"/> 
-  </a> 
-  
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="50" height="50"/> 
-  </a> 
-</p>
+## >_ WHOAMI
 
-<h3 align="left">Connect with me :</h3>
+```text
+sorawanan@kali:~$ whoami
+
+Name          : Sorawanan Jeam
+Role          : Penetration Tester @ KPMG
+Education     : Mahidol University
+Certifications: CNPen | CAPen | CAPenX
+Focus         : Offensive Security & Penetration Testing
+```
+
+## PENETRATION TESTING
+
+![Web & API Security](https://img.shields.io/badge/Web_%26_API_Security-780019?style=for-the-badge) ![Network & Infrastructure](https://img.shields.io/badge/Network_%26_Infrastructure-780019?style=for-the-badge) ![OT / ICS Security](https://img.shields.io/badge/OT_%2F_ICS_Security-780019?style=for-the-badge)
+
+![EDC Security](https://img.shields.io/badge/EDC_Security-780019?style=for-the-badge) ![Digital Forensics](https://img.shields.io/badge/Digital_Forensics-780019?style=for-the-badge) ![Active Directory](https://img.shields.io/badge/Active_Directory-780019?style=for-the-badge)
+
+![Internal Pentest](https://img.shields.io/badge/Internal_Pentest-780019?style=for-the-badge) ![External Pentest](https://img.shields.io/badge/External_Pentest-780019?style=for-the-badge) ![Security Research](https://img.shields.io/badge/Security_Research-780019?style=for-the-badge)
+
+## PENETRATION TESTING SKILLS
+
+| Type | Technical Skills |
+| :--- | :--- |
+| Web & API Security | OWASP Top 10, Authentication, Access Control, Injection, XSS, API Testing |
+| Network Security | Network Enumeration, Service Assessment, Packet Analysis |
+| External Pentest | Reconnaissance, OSINT, Attack Surface Analysis |
+| Internal Pentest | Privilege Escalation, Pivoting, Lateral Movement |
+| OT / ICS Security | OT Network Security, Industrial Protocols, Network Segmentation, OT Cyberattack Scenario Development |
+| EDC Security | Payment Terminal Security, Device Assessment, Communication Security |
+| Digital Forensics | Memory Analysis, File Analysis, Metadata Analysis, Evidence Analysis |
+| Active Directory | AD Enumeration, Kerberos, NTLM, LDAP |
+| Security Research | Vulnerability Analysis, CTF |
+
+## CERTIFICATIONS
+
+![CNPen](https://img.shields.io/badge/CNPen-9E002B?style=for-the-badge&labelColor=080808) ![CAPen](https://img.shields.io/badge/CAPen-9E002B?style=for-the-badge&labelColor=080808) ![CAPenX](https://img.shields.io/badge/CAPenX-9E002B?style=for-the-badge&labelColor=080808)
+
+## HACK THE BOX — PRO LABS
+
+<div align="left">
+
+[![Hack The Box](https://img.shields.io/badge/HACK_THE_BOX-PRO_LABS-780019?style=for-the-badge&logo=hackthebox&logoColor=FF315C&labelColor=080808)](https://www.hackthebox.com/)
+
+![Alchemy](https://img.shields.io/badge/Alchemy-161B22?style=for-the-badge&labelColor=080808&logo=hackthebox&logoColor=FF315C) ![Trusted](https://img.shields.io/badge/Trusted-161B22?style=for-the-badge&labelColor=080808&logo=hackthebox&logoColor=FF315C) ![Tengu](https://img.shields.io/badge/Tengu-161B22?style=for-the-badge&labelColor=080808&logo=hackthebox&logoColor=FF315C)
+
+</div>
+
+## DEVELOPMENT STACK
+
+### Programming & Security Scripting
+
 <p align="left">
-   
-<a target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/sorawanan-jeamjantarasakhon-73385a229/" height="30" width="40" />
-</a>
-   : https://www.linkedin.com/in/sorawanan-jeam
-  
-  
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="48" height="48" alt="Python" title="Python"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="48" height="48" alt="C" title="C"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="48" height="48" alt="C++" title="C++"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="48" height="48" alt="C#" title="C#"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="48" height="48" alt="Java" title="Java"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="48" height="48" alt="JavaScript" title="JavaScript"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg" width="48" height="48" alt="MATLAB" title="MATLAB"/>
+  <img src="https://skillicons.dev/icons?i=bash&theme=dark" width="48" height="48" alt="Bash" title="Bash"/>
+  <img src="https://skillicons.dev/icons?i=powershell&theme=dark" width="48" height="48" alt="PowerShell" title="PowerShell"/>
+</p>
+
+`Python` · `C` · `C++` · `C#` · `Java` · `JavaScript` · `MATLAB` · `Bash` · `PowerShell`
+
+### Web Development & Database
+
+<p align="left">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="48" height="48" alt="HTML5" title="HTML5"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="48" height="48" alt="CSS3" title="CSS3"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" width="48" height="48" alt="Bootstrap" title="Bootstrap"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="48" height="48" alt="React" title="React"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="48" height="48" alt="Node.js" title="Node.js"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="48" height="48" alt="MySQL" title="MySQL"/>
+</p>
+
+`HTML5` · `CSS3` · `Bootstrap` · `React` · `Node.js` · `MySQL`
+
+### Development & API Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="48" height="48" alt="Postman" title="Postman"/>
+  <img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="Git" title="Git"/>
+  <img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub" title="GitHub"/>
+  <img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" height="48" alt="VS Code" title="VS Code"/>
+  <img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" height="48" alt="Docker" title="Docker"/>
+</p>
+
+`Postman` · `Git` · `GitHub` · `VS Code` · `Docker`
+
+### UI/UX & Graphic Design
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=figma&theme=dark" width="48" height="48" alt="Figma" title="Figma"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" width="48" height="48" alt="Adobe Photoshop" title="Adobe Photoshop"/>
+  <img src="https://skillicons.dev/icons?i=ai&theme=dark" width="48" height="48" alt="Adobe Illustrator" title="Adobe Illustrator"/>
+</p>
+
+`Figma` · `Adobe Photoshop` · `Adobe Illustrator`
+
+## CONNECT
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=FF315C)](https://www.linkedin.com/in/sorawanan-jeam)
+[![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=FF315C)](https://github.com/Sorawanan)
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:780019,100:080808&height=35&section=footer"/>
+
+</div>
+
