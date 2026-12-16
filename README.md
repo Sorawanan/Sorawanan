@@ -53,7 +53,17 @@ Focus         : Offensive Security & Penetration Testing
 
 ## CERTIFICATIONS
 
-![CNPen](https://img.shields.io/badge/CNPen-9E002B?style=for-the-badge&labelColor=080808) ![CAPen](https://img.shields.io/badge/CAPen-9E002B?style=for-the-badge&labelColor=080808) ![CAPenX](https://img.shields.io/badge/CAPenX-9E002B?style=for-the-badge&labelColor=080808)
+<div align="left">
+
+![CAPenX](https://img.shields.io/badge/CAPenX-9E002B?style=for-the-badge&labelColor=080808)
+![CNPen](https://img.shields.io/badge/CNPen-9E002B?style=for-the-badge&labelColor=080808)
+![CAPen](https://img.shields.io/badge/CAPen-9E002B?style=for-the-badge&labelColor=080808)
+
+<img src="./CAPenX.png" width="100" alt="CAPenX"/>
+<img src="./CNPen.png" width="100" alt="CNPen"/>
+<img src="./CAPen.png" width="100" alt="CAPen"/>
+
+</div>
 
 ## HACK THE BOX — PRO LABS
 
@@ -61,17 +71,21 @@ Focus         : Offensive Security & Penetration Testing
 
 [![Hack The Box](https://img.shields.io/badge/HACK_THE_BOX-PRO_LABS-780019?style=for-the-badge&logo=hackthebox&logoColor=FF315C&labelColor=080808)](https://www.hackthebox.com/)
 
-![Alchemy](https://img.shields.io/badge/Alchemy-161B22?style=for-the-badge&labelColor=080808&logo=hackthebox&logoColor=FF315C) ![Trusted](https://img.shields.io/badge/Trusted-161B22?style=for-the-badge&labelColor=080808&logo=hackthebox&logoColor=FF315C) ![Tengu](https://img.shields.io/badge/Tengu-161B22?style=for-the-badge&labelColor=080808&logo=hackthebox&logoColor=FF315C)
+![Alchemy](https://img.shields.io/badge/Alchemy-161B22?style=for-the-badge&labelColor=080808&logo=hackthebox&logoColor=FF315C)
+![Tengu](https://img.shields.io/badge/Tengu-161B22?style=for-the-badge&labelColor=080808&logo=hackthebox&logoColor=FF315C)
+![Trusted](https://img.shields.io/badge/Trusted-161B22?style=for-the-badge&labelColor=080808&logo=hackthebox&logoColor=FF315C)
 
 <br/>
 
-<img src="./Alchemy.png" width="150" alt="Alchemy Pro Lab"/>
+<img src="./Alchemy.png" width="110" alt="Alchemy Pro Lab"/>
+<img src="./Tengu.png" width="100" alt="Tengu Pro Lab"/>
+<img src="./Trusted.png" width="100" alt="Trusted Pro Lab"/>
 
 </div>
 
 ## DEVELOPMENT STACK
 
-### Programming & Security Scripting
+Programming & Security Scripting
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="48" height="48" alt="Python" title="Python"/>
@@ -87,12 +101,12 @@ Focus         : Offensive Security & Penetration Testing
 
 `Python` · `C` · `C++` · `C#` · `Java` · `JavaScript` · `MATLAB` · `Bash` · `PowerShell`
 
-### Web Development & Database
+Web Development & Database
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="48" height="48" alt="HTML5" title="HTML5"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="48" height="48" alt="CSS3" title="CSS3"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" width="48" height="48" alt="Bootstrap" title="Bootstrap"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="48" height="48" alt="Bootstrap" title="Bootstrap"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="48" height="48" alt="React" title="React"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="48" height="48" alt="Node.js" title="Node.js"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="48" height="48" alt="MySQL" title="MySQL"/>
@@ -100,7 +114,7 @@ Focus         : Offensive Security & Penetration Testing
 
 `HTML5` · `CSS3` · `Bootstrap` · `React` · `Node.js` · `MySQL`
 
-### Development & API Tools
+Development & API Tools
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=postman&theme=dark" width="48" height="48" alt="Postman" title="Postman"/>
@@ -112,11 +126,11 @@ Focus         : Offensive Security & Penetration Testing
 
 `Postman` · `Git` · `GitHub` · `VS Code` · `Docker`
 
-### UI/UX & Graphic Design
+UI/UX & Graphic Design
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=figma&theme=dark" width="48" height="48" alt="Figma" title="Figma"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" width="48" height="48" alt="Adobe Photoshop" title="Adobe Photoshop"/>
+ <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-original.svg" width="48" height="48" alt="Photoshop"/>
   <img src="https://skillicons.dev/icons?i=ai&theme=dark" width="48" height="48" alt="Adobe Illustrator" title="Adobe Illustrator"/>
 </p>
 
