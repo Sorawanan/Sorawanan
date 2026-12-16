@@ -63,6 +63,10 @@ Focus         : Offensive Security & Penetration Testing
 
 ![Alchemy](https://img.shields.io/badge/Alchemy-161B22?style=for-the-badge&labelColor=080808&logo=hackthebox&logoColor=FF315C) ![Trusted](https://img.shields.io/badge/Trusted-161B22?style=for-the-badge&labelColor=080808&logo=hackthebox&logoColor=FF315C) ![Tengu](https://img.shields.io/badge/Tengu-161B22?style=for-the-badge&labelColor=080808&logo=hackthebox&logoColor=FF315C)
 
+<br/>
+
+<img src="./Alchemy.png" width="150" alt="Alchemy Pro Lab"/>
+
 </div>
 
 ## DEVELOPMENT STACK
