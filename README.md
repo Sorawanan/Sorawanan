@@ -22,11 +22,10 @@
 ```text
 sorawanan@kali:~$ whoami
 
-Name          : Sorawanan Jeam
-Role          : Penetration Tester @ KPMG
-Education     : Mahidol University
-Certifications: CNPen | CAPen | CAPenX
-Focus         : Offensive Security & Penetration Testing
+Name           : Sorawanan Jeam
+Role           : Penetration Tester @ KPMG
+Education      : Mahidol University
+Certifications : CNPen | CAPen | CAPenX
 ```
 
 ## PENETRATION TESTING
