@@ -8,8 +8,7 @@
 
 ![CNPen](https://img.shields.io/badge/CNPen-9E002B?style=for-the-badge&labelColor=080808) ![CAPen](https://img.shields.io/badge/CAPen-9E002B?style=for-the-badge&labelColor=080808) ![CAPenX](https://img.shields.io/badge/CAPenX-9E002B?style=for-the-badge&labelColor=080808)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=FF315C)](https://www.linkedin.com/in/sorawanan-jeam) ![Profile views](https://komarev.com/ghpvc/?username=Sorawanan&color=dc143c&style=flat-square)
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=FF315C)](https://www.linkedin.com/in/sorawanan-jeam)
 </div>
 
 ---
